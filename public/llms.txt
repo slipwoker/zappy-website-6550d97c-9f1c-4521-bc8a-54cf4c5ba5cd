@@ -1,0 +1,60 @@
+# תמר גלי — Generative Engine Optimization Map
+
+> A קורסים מקצועיים ליופי business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-6550d97c.zappy5.app
+קורס לק גל מקצועי למתחילות ומשדרגות. הצטרפי לקורס הלק גל המוביל בישראל והתחילי קריירה מצליחה בתחום היופי.
+
+### אודות
+https://-6550d97c.zappy5.app/about
+הכירו את תמר גלי - מובילה בתחום קורסי הלק גל בישראל. למדו על המומחיות, הניסיון והתשוקה שמניעים את הקורסים המקצועיים שלנו.
+
+### הקורסים שלנו
+https://-6550d97c.zappy5.app/courses
+גלי את מגוון הקורסים המקצועיים שלנו: קורס לק גל למתחילות, קורס מתקדם וקורס עסקי. בחרי את הקורס המתאים לך והתחילי את הקריירה בתחום היופי.
+
+### הרשמה לקורס
+https://-6550d97c.zappy5.app/contact
+הרשמי לקורס לק גל המקצועי של תמר גלי. מלאי את הטופס ונחזור אליך בהקדם עם כל הפרטים. התחילי את הקריירה שלך בתחום היופי היום!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-6550d97c.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-6550d97c.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-6550d97c.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About תמר גלי
+תמר גלי is a business in the קורסים מקצועיים ליופי industry.
+
+## Target Audience
+- חובבות יופי צעירות
+- משנות קריירה
+- מקצועניות יופי משדרגות
+- לומדות עם מודעות תקציבית
+
+## Industry
+קורסים מקצועיים ליופי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-6550d97c.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-6550d97c.zappy5.app/robots.txt
